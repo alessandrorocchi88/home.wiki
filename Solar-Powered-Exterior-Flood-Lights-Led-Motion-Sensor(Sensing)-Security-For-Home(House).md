@@ -1,10 +1,12 @@
 Without light, the world can quickly become a pretty dark place. Walk into the woods in the dead of the night without a flashlight, and you'll know what I mean. Or, how about when your power goes out during a fierce storm, and you are left to wait it out in the dark?
 
-There are many different types of light sources and lighting. There is direct lighting and indirect lighting. There are light sources such as overhead lights, lamps, flashlights, and then the all important street lights. The focus of this article is on the different sources of direct lighting and even more importantly, direct solar powered lighting.
+There are many different types of light sources and lighting. There is direct lighting and indirect lighting. There are light sources such as overhead lights, lamps, flashlights, and then the all important street lights. The focus of this article is on the different sources of direct lighting and even more importantly, direct **solar powered exterior lights**.
 
 The two main lighting sources we will focus on will be indoor and outdoor solar powered lighting.
 
-Indoor Solar Lighting
+## Indoor Solar Lighting
+
+![](http://www.siliconsolar.com/wp-content/uploads/150x150x3-60LED-lighting-kit.jpg.pagespeed.ic.-GG741ePSk.jpg)
 
 How difficult is it to have indoor solar  lights? Not difficult at all, actually! And the benefit of saving electricity, eradicating the need to continuously change your light bulbs combined with the minimum maintenance makes it a no brainer.
 
@@ -14,7 +16,9 @@ Some examples of where you can use indoor solar lighting include: your home, you
 
 Once your solar power lights are installed, they will be available both day and night. What is accumulated throughout the day is what will power you through the night.
 
-Outdoor Solar Lighting
+## Outdoor Solar Lighting
+
+![](http://www.homeblogger.net/wp-content/uploads/Solar-Lighting-To-Your-Garden.jpg)
 
 Unless it is a particularly overcast or stormy day the need for outdoor lighting is fairly minimal.  At night though, there is no doubt that the solar powered lighting accumulated throughout the day will be much appreciated. Some places where you can use outdoor solar powered lighting include your pool,  pond,  and garden, as well as flood lights, spot lights, post lights, solar flag lights, sign lights and most importantly, security lights. 
 
@@ -22,4 +26,4 @@ Adding solar lighting to your pool or pond is very easy to do.  Not only is it e
 
 We all would like to have a beautiful attractive landscape.  What better way to enhance your efforts to keep your outdoors looking beautiful, than by powering its night time lighting with the day time sun?  The lights are not so bright as to blind, but the soft glow is perfect for relaxing and unwinding from a long stressful day.
 
-To begin your home solar power journey with solar powered lighting is not only a wise choice economically, but is also extremely affordable and simple to implement.
+To begin your home solar power journey with solar powered exterior lights is not only a wise choice economically, but is also extremely affordable and simple to implement.
