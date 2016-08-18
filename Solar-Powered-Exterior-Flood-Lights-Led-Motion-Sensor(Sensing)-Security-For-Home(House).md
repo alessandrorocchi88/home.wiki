@@ -1,5 +1,7 @@
 Without light, the world can quickly become a pretty dark place. Walk into the woods in the dead of the night without a flashlight, and you'll know what I mean. Or, how about when your power goes out during a fierce storm, and you are left to wait it out in the dark?
 
+Read more: _**[solar powered exterior flood lights](https://github.com/alessandrorocchi88/home/wiki/Solar-Powered-Exterior-Flood-Lights-Led-Motion-Sensor(Sensing)-Security-For-Home(House))**_
+
 There are many different types of light sources and lighting. There is direct lighting and indirect lighting. There are light sources such as overhead lights, lamps, flashlights, and then the all important street lights. The focus of this article is on the different sources of direct lighting and even more importantly, direct **solar powered exterior lights**.
 
 The two main lighting sources we will focus on will be indoor and outdoor solar powered lighting.
